@@ -1,0 +1,9 @@
+{
+  "display_name": "甄心甄意·衣柜（双模存储扩展版）",
+  "loading_order": 50,
+  "version": "2.5.0-ext.6",
+  "author": "qingfeifeiya (V2.5.0 原版) / 双模存储扩展改造",
+  "js": "index.js",
+  "homePage": "https://github.com/dis0neplay/zhenxin-wardrobe",
+  "description": "甄心甄意 V2.5.0 原生 SillyTavern 扩展版：去除酒馆助手依赖，支持 IndexedDB 与本地服务端分片双模存储，解决大衣柜拖慢 settings.json 卡顿。"
+}
