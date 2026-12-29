@@ -1,11 +1,24 @@
 # 甄心甄意·衣柜｜SillyTavern 前端扩展
 
-**前端 2.5.0-ext.6** · [下载前端 ZIP 和酒馆助手脚本](https://github.com/dis0neplay/zhenxin-wardrobe/releases/tag/v2.5.0-ext.6) · [可选服务端 1.0.5](https://github.com/dis0neplay/zhenxin-wardrobe-server#readme) · [迁移与回退指南](https://github.com/dis0neplay/zhenxin-wardrobe-server/releases/download/v1.0.5/UPGRADE.md)
+**前端 2.5.0-ext.6** · **[Windows 首选 · 下载双击安装包](https://github.com/dis0neplay/zhenxin-wardrobe-server/releases/download/v1.0.5/zhenxin-wardrobe-server-setup-1.0.5-windows-x64.zip)**（可选后端） · [安装衣柜界面](#安装和更新) · [前端 ZIP 和助手脚本](https://github.com/dis0neplay/zhenxin-wardrobe/releases/tag/v2.5.0-ext.6)
 
 按角色建立衣柜，批量导入图片，把整套服饰拆成单品，再在搭配台组合。AI 视觉工坊可以根据图片生成描述。衣柜也支持世界书绑定和不同备选回复下的穿戴记录。
 
 > [!WARNING]
 > **老用户先导出、再升级。千万别先删除旧后端。** 服务端 1.0.4 及更早版本可能把全部服饰和图片放在 `plugins/zhenxin-wardrobe/data/`。如果某个页面还显示完整衣柜，请先在该页面导出，别急着刷新、卸载或清理网站数据。
+
+## Windows 首选双击安装后端
+
+[前端扩展或助手脚本](#安装和更新)提供衣柜按钮，只用浏览器保存时装它就够了。要让手机和电脑共用衣柜，或给旧后端升级，请在运行酒馆的 Windows 电脑上下载[双击安装包](https://github.com/dis0neplay/zhenxin-wardrobe-server/releases/download/v1.0.5/zhenxin-wardrobe-server-setup-1.0.5-windows-x64.zip)。包内附「跟着图装.html」。
+
+1. 老用户先[导出带图 ZIP](#先备份全衣柜)，保留旧文件夹。关掉启动酒馆的窗口，只关网页还不够。
+2. 解压后双击 **甄心甄意-衣柜后端安装.exe**。选平时启动酒馆的文件夹（里面有 `server.js`），点「检查目录」，按提示勾选后点「开始安装」。
+3. 安装器会先备份。默认单账号下，全新空衣柜会自动导入完整旧库。已有衣服就先「查看清单」，选「确认添加」只补缺少的，也可以选「这次先不加」。
+4. **直接点「完成」就会保留备份**。导入核对成功后，只有勾选并再点「移到回收站」才会移走本次备份。旧库原件保留。重新启动酒馆，用原浏览器和账号检查件数和图片。
+
+适用 Windows 10 / 11 64 位，需 Node.js 20 或以上。旧版手动安装和 Git 更新都能识别。已用 Git 安装需有 Git 和网络。程序未签名，若系统拦截，或使用云端、多账号酒馆，请看[后端安装与备份说明](https://github.com/dis0neplay/zhenxin-wardrobe-server#安装方式)。只剩旧插件的 `data` 备份？先看[旧库副本恢复步骤](https://github.com/dis0neplay/zhenxin-wardrobe-server#从本人的旧库副本恢复)。换电脑时要同时保留原账号 `user/images/` 里的图片。
+
+## 按使用情况选择
 
 | 你的情况 | 从这里开始 |
 | --- | --- |
@@ -60,7 +73,7 @@ https://github.com/dis0neplay/zhenxin-wardrobe
 | 当前状态 | 操作顺序 |
 | --- | --- |
 | 浏览器本地存储（IndexedDB） | 保留原浏览器配置、账号、协议、主机名和端口，直接更新前端。换浏览器或从 IP 地址改用域名时，原库可能不可见。 |
-| 本地服务分片存储 | **先升级后端，再更新前端。** 请管理员停服备份旧插件和账号数据，按[服务端升级步骤](https://github.com/dis0neplay/zhenxin-wardrobe-server#旧版升级)迁入 1.0.5。不要先卸载旧后端，也不要并排安装第二份。 |
+| 本地服务分片存储 | **先升级后端，再更新前端。** 先备份旧插件和账号数据。Windows 电脑首选[双击安装](#windows-首选双击安装后端)，其他环境看[服务端升级步骤](https://github.com/dis0neplay/zhenxin-wardrobe-server#旧版升级)。不要先卸载旧后端，也不要并排安装第二份。 |
 | 以前用后端，现在却显示浏览器存储或只读 | 暂停编辑。先核对酒馆地址、登录账号和后端是否正常启动，再扫描历史库存。不要把当前看到的少量服饰当作全部库存。 |
 
 ### 更新前端
